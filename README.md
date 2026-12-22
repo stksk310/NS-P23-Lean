@@ -109,9 +109,15 @@ Affiliation: Independent researcher, Japan
 ORCID: https://orcid.org/0009-0005-4230-0268
 ```
 
-Citation: [CITATION.cff](CITATION.cff)
+### Paper preprint
 
-DOI: pending Zenodo publication
+Keisuke Sato. [*Minimal relations of four-generated nearly Gorenstein numerical semigroups*](https://zenodo.org/records/25516837). Zenodo, v1 (2026). DOI: [`10.5281/zenodo.25516837`](https://doi.org/10.5281/zenodo.25516837).
+
+### Lean software
+
+Citation metadata: [CITATION.cff](CITATION.cff). NS-P23-Lean v1.0.0 software DOI: [`10.5281/zenodo.23188319`](https://doi.org/10.5281/zenodo.23188319).
+
+To verify the archived release, use [`PUBLIC_SHA256SUMS` at the `v1.0.0` tag](https://github.com/stksk310/NS-P23-Lean/blob/v1.0.0/PUBLIC_SHA256SUMS) with the release files.
 
 ## License
 
